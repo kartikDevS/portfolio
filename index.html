@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>My Portfolio</title>
+        <meta name="description" content="kartik yadav, webdev, coder, engineer">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+        <link rel="stylesheet" href="styles.css">
+        <script src="https://kit.fontawesome.com/3362aee1ac.js" crossorigin="anonymous"></script>
+
+
+
+        <style>
+        <!-- /* Mobile (phone) adjustments */
+        /* @media (max-width: 600px) {
+            #top-panel { gap: 8px; padding: 6px 8px; justify-content: space-between }
+            #top-panel i { font-size: 1.2rem !important }
+            #box { height: auto; padding: 18px }
+            #para1 { padding: 12px }
+            #para1 h3 { display:block; font-size: 1rem }
+            #kartik { display:block; font-size: 36px !important; line-height:1 }
+            #ee { font-size: 36px }
+            #para1 h3[style] { margin-left: 0; display:block }
+            #para2 { padding: 12px; font-size: 16px; text-align: left }
+            #next { left: auto; position: static; margin-top: 12px }
+            footer { display:block; text-align:center; padding: 14px }
+            footer a, footer span { display:block; margin-top:6px }
+        } */
+          /* Dark/background toggle: switch body background to black but keep header/footer colors
+              and make content inside #box white */
+          body.alt-bg { background-image: none !important; background-color: #000 !important }
+          body.alt-bg #box, body.alt-bg #box * { color: #fff !important }
+          #themeToggle { background:#14213d;color:#fff;border:none;padding:8px 12px;border-radius:8px;cursor:pointer }
+          /* Centered container for the toggle button below the header */
+          #themeToggleContainer{ position: fixed; top: 72px; left: 50%; transform: translateX(-50%); z-index: 1000 } 
+        </style>
+
+
+
+    </head>
+    <body>
+        <header>
+            <nav id="top-panel">
+                <a id="linkedin" href="https://www.linkedin.com/in/kartik-yadav-b6815b369?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">
+                    <i id="n1" class="fa-brands fa-linkedin fa-2xl" style="color: #054d85;"></i>
+                    <i id="mn1" class="fa-brands fa-linkedin" style="color: #054d85;"></i>
+                </a>
+                <a id="github" href="https://github.com/kartikDevS">
+                    <i id="n2" class="fa-brands fa-github fa-2xl" style="color: #000000;"></i>
+                    <i id="mn2" class="fa-brands fa-github" style="color: #000000;"></i>
+                </a>
+                <a id="hackerrank" href="https://www.hackerrank.com/profile/kartikworks8">
+                    <i id="n3" class="fa-brands fa-hackerrank fa-2xl" style="color:#14213d;"></i>
+                    <i id="mn3" class="fa-brands fa-hackerrank" style="color:#14213d;"></i>
+                </a>
+                <a id="drive" href="https://drive.google.com/file/d/17BQhBt4riJVa2w9xeECH14Fj0OHpnXAB/view?usp=drivesdk">
+                    <i id="n4" class="fa-brands fa-google-drive fa-2xl" style="color: #244c6b;"></i>
+                    <i id="mn4" class="fa-brands fa-google-drive" style="color: #244c6b;"></i>
+                </a>
+                <a id="underline" href="h.html" style="color:#ffffff"><span style="font-weight: bolder; font-family:Arial, Helvetica, sans-serif; font-size: larger;">Hire me</span></a>       
+            </nav>
+        </header>
+        <div id="box">
+            <div id="para1">
+            <h3 id="Software" style="display: inline-block; font-style: italic;">Software Developer</h3><br>
+            <h1 id="kartik" style="display: inline-block; font-size: 60px;">Kartik</h1><br><h1 id="ee">Yadav</h1>
+            <h3 id="cse" style="display: inline-block; margin-left: 2%; ">B.Tech CSE Student</h3>
+            <div id="themeToggleContainer" aria-hidden="false">
+                <button id="themeToggle" aria-pressed="false">Toggle background</button>
+            </div>
+            </div>
+            <div id="arrow">
+                <a id="next" href="more.html">
+                    <i class="fa-solid fa-arrow-right fa-2xl" style="color: #000000;"></i>
+                </a>
+            </div>
+            <div id="final">
+                <p style="font-weight:lighter;"><h1>Tech Stack</h1><br>
+                    <h3>Languages:</h3> C, Python, HTML5, CSS3, JavaScript (Basic)<br><br>
+                    <h3>Web Development:</h3> Responsive Design, UI/UX Principles, Frontend Development<br><br>
+                    <h3>Creative Suite:</h3> Adobe Premiere Pro, After Effects, DaVinci Resolve<br><br>
+                    <h3>Tools & Platforms:</h3> Git/GitHub, VS Code, Canva, LinkedIn Branding
+                </p>
+            </div>
+            <div id="para2">
+                <p>
+                    I build clean, modern websites <br>and I’m currently learning<br> Python, DSA, and Web Development <br>to create real-world projects<br> and scalable tech products
+                </p>
+            </div>
+        </div>
+        <footer style="color:#14213d">
+            <span style="color:#14213d; font-weight: bold; font-size: large;">
+            Address: Meerut, Uttar Pradesh<br><p id="India" style="display: inline;"> India</p>
+            </span>
+            <a id="mail" href="mailto:kartik9136@gmail.com"><span style="color:#14213d; font-weight: bold; font-size: large;">Mail me:</span> ka***@gmail.com</a>
+            <a id="phone" href="tel:919818184480"><span style="color:#14213d; font-weight: bold; font-size: large;">Call me:</span> 91+98****80</a>
+        </footer>
+        <script>
+        (function(){
+            const btn = document.getElementById('themeToggle');
+            if(!btn) return;
+            btn.addEventListener('click', function(){
+                document.body.classList.toggle('alt-bg');
+                const pressed = document.body.classList.contains('alt-bg');
+                btn.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+                btn.textContent = pressed ? 'Normal background' : 'Toggle background';
+            });
+        })();
+        </script>
+    </body>
+</html>
